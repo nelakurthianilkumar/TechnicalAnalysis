@@ -1,0 +1,6 @@
+# BDA400 Assignment 5 — Development Stage
+Anil Kumar Nelakurthi
+
+Open RStudio, set working directory to this folder, and run `source("run_tests.R")`. All nine checks should print PASS. Actual R execution is pending. No external indicator packages are used. MACD depends on EMA; StochRSI depends on RSI and SMA. SMA returns complete windows only; EMA starts at the first observation; standard deviation uses population denominator. Regression uses the assignment's specified subset indices. RSI follows the supplied first-step smoothing pseudocode, with 50 for flat prices. StochRSI uses global RSI extrema per the pseudocode, not a causal rolling indicator; do not use it for historical trading signals. Undefined normalization returns NA. Crossover returns Up/Down/None and crossunder returns True/False/None strings.
+
+For stock analysis, place original daily OHLCV CSV files in data/ (Date, Open, High, Low, Close, Volume columns), then run `source("stock_analysis.R")`. Example MACD crossing signals are educational, not investment recommendations. The original data is not bundled. Upload this folder and the final report to the TechnicalAnalysis repository under Assignment5. Verify the repository URL before submitting the cover PDF.
